@@ -9,6 +9,7 @@
   <key>CFBundleExecutable</key><string>$(EXECUTABLE_NAME)</string>
   <key>CFBundleIdentifier</key><string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
   <key>NSHealthShareUsageDescription</key><string>Atlas reads your workouts and their routes so the walks you have already recorded appear on your map. It never writes to Health.</string>
+  <key>NSHealthUpdateUsageDescription</key><string>Atlas never saves anything to Health. Apple asks every app that links HealthKit to include this note, so here it is: Atlas only reads your workouts.</string>
   <key>ITSAppUsesNonExemptEncryption</key><false/>
   <key>UILaunchScreen</key><dict/>
   <key>UISupportedInterfaceOrientations</key>
