@@ -3,7 +3,7 @@ import PackageDescription
 
 let package = Package(
     name: "AtlasCore",
-    platforms: [.macOS(.v14), .iOS(.v17)],
+    platforms: [.macOS(.v15), .iOS(.v18)],
     products: [
         .library(name: "AtlasCore", targets: ["AtlasCore"]),
         .executable(name: "atlas-cli", targets: ["AtlasCLI"]),
